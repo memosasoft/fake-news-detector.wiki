@@ -14,19 +14,17 @@ title: The Best Online Tools To Know Everything About a Website - Digital Inspir
 url: https://www.labnol.org/internet/tools/best-online-tools-for-webmasters-know-everything-about-websites/2744/
 
 [news_API.txt](https://github.com/memosasoft/fake-news-detector-1.0/files/7797291/news_API.txt)
+Memo Sim @ Fake news detector filters project
 
-Here is the extracted stats data 
--------------------
-SPAM             : 69
-LINK             : -10
-QUALITY          : 134
-DATA SIZE        : 2953 words in html
+I found many public News API. I will try to build a JSON module to interface with 3 or 4 News API.
 
-SPAM    Ratio %  : 0.02336606840501185
-QUALITY Ratio %  : 0.04537758211987809
+We will the query the API for the fake story that needs to be discredited.
 
-CONTENT   : -1409
-GLOBAL Q  : Failed
-SECURITY  : Failed unsafe source
+We found a list of fake news heading and it will be the test data for the API module.
 
-The system need to be able to learn and share information between programs.
+public-api-lists 
+https://public-api-lists.github.io/public-api-lists/
+Stars Fork Issues PRs Welcome
+
+A collective list of free APIs for use in software and web development.
+For information on contributing to this project, please see the contributing guide.
