@@ -12,7 +12,9 @@ quality indicators and statistics for web page quality source evaluation.
 
 I found many public News API. I will try to build a JSON module to interface with 3 or 4 News API.
 
-We will the query the API for the fake story that needs to be discredited.
+We will then query the API's for the fake story that needs to be verified.
+
+Some NLP will be needed for proper matching.
 
 We found a list of fake news heading and it will be the test data for the API module.
 
