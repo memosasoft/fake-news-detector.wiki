@@ -2,13 +2,13 @@ Welcome to the fake-news-detector-1.0 wiki!
 
 Memo Sim @ Fake news detector filters project
 
-AFTER TESTING : THE LIST CONCEPT WORKS VERY WELL
+**AFTER TESTING : THE LIST CONCEPT WORKS VERY WELL**
 
 The lists work very well together and the system is able to detect bad and 
 good sites. I am very happy with this module. I am also able to get nice
 quality indicators and statistics for web page quality source evaluation.
 
-NEWS API Module
+**NEWS API Module**
 
 I found many public News API. I will try to build a JSON module to interface with 3 or 4 News API.
 
